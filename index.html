@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ZMH Creative Design | Portfolio</title>
+    <title>ZMH Graphic Design Studio</title>
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600;900&family=Syne:wght@700;800&display=swap" rel="stylesheet">
 </head>
 <body>
 
@@ -22,64 +22,64 @@
     <!-- Hero Section -->
     <header class="hero">
         <div class="hero-content">
-            <h1>CREATIVE <br><span>GRAPHIC DESIGN</span></h1>
-            <p>Elevating your brand with bold visuals and modern design.</p>
-            <a href="#work" class="btn">View My Work</a>
+            <h1>VISUAL <br><span>STORYTELLER</span></h1>
+            <p>Graphic Design Studio based in Myanmar. Turning your ideas into bold, modern, and unforgettable visuals.</p>
+            <a href="#work" class="btn">Explore Portfolio</a>
         </div>
     </header>
 
-    <!-- Portfolio Section -->
+    <!-- Portfolio Grid Section (Bento Grid) -->
     <section id="work" class="portfolio">
         <h2>Selected Works</h2>
-        <div class="grid">
-            <!-- 1 -->
-            <div class="card">
-                <img src="IMG_5429.png" alt="Design 1">
+        <div class="bento-grid">
+            <!-- Item 1: Large Feature -->
+            <div class="grid-item item-large">
+                <img src="IMG_5429.png" alt="ZMH Coffee">
                 <div class="overlay">
                     <h3>ZMH COFFEE</h3>
-                    <p>Product Advertisement</p>
+                    <p>Premium Cold Brew Ad</p>
                 </div>
             </div>
 
-            <!-- 2 -->
-            <div class="card">
-                <img src="IMG_5430.png" alt="Design 2">
+            <!-- Item 2: Normal -->
+            <div class="grid-item">
+                <img src="IMG_5430.png" alt="Noodle">
                 <div class="overlay">
                     <h3>SHWE TAUNG KHAUK SWE</h3>
                     <p>Food Poster Design</p>
                 </div>
             </div>
 
-            <!-- 3 -->
-            <div class="card">
-                <img src="IMG_5431.png" alt="Design 3">
+            <!-- Item 3: Normal -->
+            <div class="grid-item">
+                <img src="IMG_5431.png" alt="Shoe Neon">
                 <div class="overlay">
                     <h3>ZMH SPORT</h3>
                     <p>Dynamic Sneaker Ad</p>
                 </div>
             </div>
 
-            <!-- 4 -->
-            <div class="card">
-                <img src="IMG_5433.png" alt="Design 4">
+            <!-- Item 4: Wide -->
+            <div class="grid-item item-wide">
+                <img src="IMG_5433.png" alt="Shoe Luxury">
                 <div class="overlay">
                     <h3>ZMH ATHLETICS</h3>
                     <p>Premium Brand Identity</p>
                 </div>
             </div>
 
-            <!-- 5 -->
-            <div class="card">
-                <img src="IMG_5434.png" alt="Design 5">
+            <!-- Item 5: Normal -->
+            <div class="grid-item">
+                <img src="IMG_5434.png" alt="Fertilizer">
                 <div class="overlay">
                     <h3>ZMH G-46</h3>
                     <p>Agricultural Ad</p>
                 </div>
             </div>
 
-            <!-- 6 -->
-            <div class="card">
-                <img src="IMG_5435.png" alt="Design 6">
+            <!-- Item 6: Normal -->
+            <div class="grid-item">
+                <img src="IMG_5435.png" alt="Taco">
                 <div class="overlay">
                     <h3>CHICKEN TACO</h3>
                     <p>Promo Poster</p>
@@ -90,16 +90,47 @@
 
     <!-- About Section -->
     <section id="about" class="about">
-        <h2>About Me</h2>
-        <p>I am a passionate Graphic Designer from Myanmar. I specialize in creating eye-catching advertisements, brand identities, and social media posters that help businesses grow.</p>
+        <h2>About ZMH Studio</h2>
+        <p>We are a creative graphic design studio specializing in social media advertisements, brand identities, and commercial posters. We help businesses stand out with clean, modern, and impactful design.</p>
     </section>
 
-    <!-- Contact Section -->
+    <!-- Contact Section (Form) -->
     <section id="contact" class="contact">
         <h2>Let's Work Together</h2>
-        <p>Need a poster or brand design for your business?</p>
-        <a href="https://t.me/yourusername" class="btn" target="_blank">Contact on Telegram</a>
-        <p class="phone">📞 +95 9 1234 56789</p>
+        <p>Have a project in mind? Fill out the form below!</p>
+
+        <form action="https://formsubmit.co/graphicdesignerzwe@gmail.com" method="POST" class="contact-form">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_subject" value="New Design Inquiry from ZMH Portfolio!">
+            <input type="hidden" name="_template" value="table">
+
+            <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Your Message</label>
+                <textarea id="message" name="message" rows="4" placeholder="Tell me about your design needs..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn submit-btn">🚀 Send Message</button>
+        </form>
+
+        <div class="other-contacts">
+            <p>📞 <a href="tel:+959774003879">+95 9 774 003 879</a></p>
+            <p>💬 <a href="https://t.me/zmh1732025" target="_blank">@zmh1732025</a></p>
+        </div>
     </section>
 
     <script src="script.js"></script>
