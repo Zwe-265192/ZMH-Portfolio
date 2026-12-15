@@ -6,7 +6,6 @@ const dotsContainer = document.getElementById("dots");
 let currentSlide = 0;
 let slideInterval;
 
-// Create Dots
 slides.forEach((_, index) => {
     const dot = document.createElement("div");
     dot.classList.add("dot");
@@ -34,40 +33,25 @@ function goToSlide(index) {
     resetInterval();
 }
 
-function nextSlide() {
-    showSlide(currentSlide + 1);
-}
-function prevSlide() {
-    showSlide(currentSlide - 1);
-}
+function nextSlide() { showSlide(currentSlide + 1); }
+function prevSlide() { showSlide(currentSlide - 1); }
 
-nextBtn.addEventListener("click", () => {
-    nextSlide();
-    resetInterval();
-});
-
-prevBtn.addEventListener("click", () => {
-    prevSlide();
-    resetInterval();
-});
+nextBtn.addEventListener("click", () => { nextSlide(); resetInterval(); });
+prevBtn.addEventListener("click", () => { prevSlide(); resetInterval(); });
 
 function startInterval() {
-    slideInterval = setInterval(nextSlide, 4000); // 4 seconds
+    slideInterval = setInterval(nextSlide, 4000);
 }
 function resetInterval() {
     clearInterval(slideInterval);
     startInterval();
 }
-
 startInterval();
 
-// Smooth scroll (if needed)
 document.querySelectorAll('nav a').forEach(anchor => {
     anchor.addEventListener('click', function(e) {
         e.preventDefault();
         const target = document.querySelector(this.getAttribute('href'));
-        if(target) {
-            target.scrollIntoView({ behavior: 'smooth' });
-        }
+        if(target) target.scrollIntoView({ behavior: 'smooth' });
     });
 });
