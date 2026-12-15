@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ZMH Graphic Design Studio</title>
+    <title>ZMH Graphic Design Studio | Portfolio</title>
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600;900&family=Syne:wght@700;800&display=swap" rel="stylesheet">
 </head>
@@ -28,63 +28,73 @@
         </div>
     </header>
 
-    <!-- Portfolio Grid Section (Bento Grid) -->
+    <!-- Slide Show Section -->
     <section id="work" class="portfolio">
         <h2>Selected Works</h2>
-        <div class="bento-grid">
-            <!-- Item 1: Large Feature -->
-            <div class="grid-item item-large">
-                <img src="IMG_5429.png" alt="ZMH Coffee">
-                <div class="overlay">
-                    <h3>ZMH COFFEE</h3>
-                    <p>Premium Cold Brew Ad</p>
+        
+        <div class="slider-container">
+            <div class="slider" id="slider">
+                <!-- Slide 1 -->
+                <div class="slide active">
+                    <img src="IMG_5429.png" alt="ZMH Coffee">
+                    <div class="slide-caption">
+                        <h3>ZMH COFFEE</h3>
+                        <p>Premium Cold Brew Advertisement</p>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="slide">
+                    <img src="IMG_5430.png" alt="Shwe Taung Khauk Swe">
+                    <div class="slide-caption">
+                        <h3>SHWE TAUNG KHAUK SWE</h3>
+                        <p>Traditional Food Poster Design</p>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="slide">
+                    <img src="IMG_5431.png" alt="ZMH Sport">
+                    <div class="slide-caption">
+                        <h3>ZMH SPORT</h3>
+                        <p>Dynamic Sneaker Advertisement</p>
+                    </div>
+                </div>
+
+                <!-- Slide 4 -->
+                <div class="slide">
+                    <img src="IMG_5433.png" alt="ZMH Athletics">
+                    <div class="slide-caption">
+                        <h3>ZMH ATHLETICS</h3>
+                        <p>Premium Brand Identity</p>
+                    </div>
+                </div>
+
+                <!-- Slide 5 -->
+                <div class="slide">
+                    <img src="IMG_5434.png" alt="ZMH G-46">
+                    <div class="slide-caption">
+                        <h3>ZMH G-46</h3>
+                        <p>Agricultural Fertilizer Ad</p>
+                    </div>
+                </div>
+
+                <!-- Slide 6 -->
+                <div class="slide">
+                    <img src="IMG_5435.png" alt="Chicken Taco">
+                    <div class="slide-caption">
+                        <h3>CHICKEN TACO</h3>
+                        <p>Promo Poster Design</p>
+                    </div>
                 </div>
             </div>
 
-            <!-- Item 2: Normal -->
-            <div class="grid-item">
-                <img src="IMG_5430.png" alt="Noodle">
-                <div class="overlay">
-                    <h3>SHWE TAUNG KHAUK SWE</h3>
-                    <p>Food Poster Design</p>
-                </div>
-            </div>
+            <!-- Navigation Arrows -->
+            <button class="prev" id="prevBtn">&#10094;</button>
+            <button class="next" id="nextBtn">&#10095;</button>
 
-            <!-- Item 3: Normal -->
-            <div class="grid-item">
-                <img src="IMG_5431.png" alt="Shoe Neon">
-                <div class="overlay">
-                    <h3>ZMH SPORT</h3>
-                    <p>Dynamic Sneaker Ad</p>
-                </div>
-            </div>
-
-            <!-- Item 4: Wide -->
-            <div class="grid-item item-wide">
-                <img src="IMG_5433.png" alt="Shoe Luxury">
-                <div class="overlay">
-                    <h3>ZMH ATHLETICS</h3>
-                    <p>Premium Brand Identity</p>
-                </div>
-            </div>
-
-            <!-- Item 5: Normal -->
-            <div class="grid-item">
-                <img src="IMG_5434.png" alt="Fertilizer">
-                <div class="overlay">
-                    <h3>ZMH G-46</h3>
-                    <p>Agricultural Ad</p>
-                </div>
-            </div>
-
-            <!-- Item 6: Normal -->
-            <div class="grid-item">
-                <img src="IMG_5435.png" alt="Taco">
-                <div class="overlay">
-                    <h3>CHICKEN TACO</h3>
-                    <p>Promo Poster</p>
-                </div>
-            </div>
+            <!-- Dots -->
+            <div class="dots" id="dots"></div>
         </div>
     </section>
 
@@ -94,7 +104,7 @@
         <p>We are a creative graphic design studio specializing in social media advertisements, brand identities, and commercial posters. We help businesses stand out with clean, modern, and impactful design.</p>
     </section>
 
-    <!-- Contact Section (Form) -->
+    <!-- Contact Section -->
     <section id="contact" class="contact">
         <h2>Let's Work Together</h2>
         <p>Have a project in mind? Fill out the form below!</p>
