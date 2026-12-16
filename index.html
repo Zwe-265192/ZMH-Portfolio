@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ZMH Graphic Design Studio | Liquid Glass Portfolio</title>
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600;800;900&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600;800;900&family=Syne:wght@700;800&family=Padauk:wght@400;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
@@ -23,9 +23,12 @@
             <span>ZMH<span class="dot">.</span></span>
         </div>
         <ul>
-            <li><a href="#work">Work</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#contact">Contact</a></li>
+            <li><a href="#work" data-key="nav_work">Work</a></li>
+            <li><a href="#about" data-key="nav_about">About</a></li>
+            <li><a href="#contact" data-key="nav_contact">Contact</a></li>
+            <li>
+                <button id="langToggle" class="lang-btn">🇲🇲 မြန်မာ</button>
+            </li>
         </ul>
     </nav>
 
@@ -33,10 +36,10 @@
     <header class="hero">
         <div class="hero-glass">
             <div class="hero-content">
-                <span class="badge">✨ CREATIVE STUDIO</span>
-                <h1>VISUAL <br><span class="gradient-text">STORYTELLER</span></h1>
-                <p>Graphic Design Studio based in Myanmar. Turning your ideas into bold, modern, and unforgettable visuals.</p>
-                <a href="#work" class="btn-glass primary-btn">Explore Portfolio 🚀</a>
+                <span class="badge" data-key="hero_badge">✨ CREATIVE STUDIO</span>
+                <h1 data-key="hero_title">VISUAL <br><span class="gradient-text">STORYTELLER</span></h1>
+                <p data-key="hero_desc">Graphic Design Studio based in Myanmar. Turning your ideas into bold, modern, and unforgettable visuals.</p>
+                <a href="#work" class="btn-glass primary-btn" data-key="hero_btn">Explore Portfolio 🚀</a>
             </div>
             <div class="hero-mascot">
                 <img src="IMG_5504.png" alt="ZMH Mascot">
@@ -46,7 +49,7 @@
 
     <!-- Slide Show Section -->
     <section id="work" class="portfolio">
-        <h2 class="section-title">Selected <span>Works</span></h2>
+        <h2 class="section-title" data-key="work_title">Selected <span>Works</span></h2>
 
         <div class="slider-glass">
             <div class="slider" id="slider">
@@ -54,42 +57,42 @@
                     <img src="IMG_5429.png" alt="ZMH Coffee">
                     <div class="slide-caption">
                         <h3>ZMH COFFEE</h3>
-                        <p>Premium Cold Brew Advertisement</p>
+                        <p data-key="slide_1">Premium Cold Brew Advertisement</p>
                     </div>
                 </div>
                 <div class="slide">
                     <img src="IMG_5430.png" alt="Shwe Taung Khauk Swe">
                     <div class="slide-caption">
-                        <h3>SHWE TAUNG KHAUK SWE</h3>
-                        <p>Traditional Food Poster Design</p>
+                        <h3 data-key="slide_2_title">SHWE TAUNG KHAUK SWE</h3>
+                        <p data-key="slide_2">Traditional Food Poster Design</p>
                     </div>
                 </div>
                 <div class="slide">
                     <img src="IMG_5431.png" alt="ZMH Sport">
                     <div class="slide-caption">
                         <h3>ZMH SPORT</h3>
-                        <p>Dynamic Sneaker Advertisement</p>
+                        <p data-key="slide_3">Dynamic Sneaker Advertisement</p>
                     </div>
                 </div>
                 <div class="slide">
                     <img src="IMG_5433.png" alt="ZMH Athletics">
                     <div class="slide-caption">
                         <h3>ZMH ATHLETICS</h3>
-                        <p>Premium Brand Identity</p>
+                        <p data-key="slide_4">Premium Brand Identity</p>
                     </div>
                 </div>
                 <div class="slide">
                     <img src="IMG_5434.png" alt="ZMH G-46">
                     <div class="slide-caption">
                         <h3>ZMH G-46</h3>
-                        <p>Agricultural Fertilizer Ad</p>
+                        <p data-key="slide_5">Agricultural Fertilizer Ad</p>
                     </div>
                 </div>
                 <div class="slide">
                     <img src="IMG_5435.png" alt="Chicken Taco">
                     <div class="slide-caption">
                         <h3>CHICKEN TACO</h3>
-                        <p>Promo Poster Design</p>
+                        <p data-key="slide_6">Promo Poster Design</p>
                     </div>
                 </div>
             </div>
@@ -104,9 +107,9 @@
     <section id="about" class="about">
         <div class="glass-card about-card">
             <div class="about-content">
-                <span class="badge">💎 ABOUT US</span>
-                <h2>About <span class="gradient-text">ZMH Studio</span></h2>
-                <p>We are a creative graphic design studio specializing in social media advertisements, brand identities, and commercial posters. We help businesses stand out with clean, modern, and impactful design.</p>
+                <span class="badge" data-key="about_badge">💎 ABOUT US</span>
+                <h2 data-key="about_title">About <span class="gradient-text">ZMH Studio</span></h2>
+                <p data-key="about_desc">We are a creative graphic design studio specializing in social media advertisements, brand identities, and commercial posters. We help businesses stand out with clean, modern, and impactful design.</p>
             </div>
             <div class="about-mascot">
                 <img src="IMG_5505.png" alt="ZMH Creative Mascot">
@@ -120,8 +123,8 @@
             <div class="contact-mascot">
                 <img src="IMG_5505.png" alt="ZMH Mascot">
             </div>
-            <h2>Let's <span class="gradient-text">Work Together</span></h2>
-            <p>Have a project in mind? Fill out the form below!</p>
+            <h2 data-key="contact_title">Let's <span class="gradient-text">Work Together</span></h2>
+            <p data-key="contact_desc">Have a project in mind? Fill out the form below!</p>
 
             <form action="https://formsubmit.co/graphicdesignerzwe@gmail.com" method="POST" class="contact-form">
                 <input type="hidden" name="_captcha" value="false">
@@ -129,26 +132,26 @@
                 <input type="hidden" name="_template" value="table">
 
                 <div class="form-group">
-                    <label for="name">Your Name</label>
-                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                    <label for="name" data-key="form_name">Your Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" data-key-placeholder="placeholder_name" required>
                 </div>
 
                 <div class="form-group">
-                    <label for="phone">Phone Number</label>
-                    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+                    <label for="phone" data-key="form_phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" data-key-placeholder="placeholder_phone" required>
                 </div>
 
                 <div class="form-group">
-                    <label for="email">Email Address</label>
-                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    <label for="email" data-key="form_email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" data-key-placeholder="placeholder_email" required>
                 </div>
 
                 <div class="form-group">
-                    <label for="message">Your Message</label>
-                    <textarea id="message" name="message" rows="4" placeholder="Tell me about your design needs..." required></textarea>
+                    <label for="message" data-key="form_message">Your Message</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Tell me about your design needs..." data-key-placeholder="placeholder_message" required></textarea>
                 </div>
 
-                <button type="submit" class="btn-glass primary-btn submit-btn">🚀 Send Message</button>
+                <button type="submit" class="btn-glass primary-btn submit-btn" data-key="form_btn">🚀 Send Message</button>
             </form>
 
             <div class="other-contacts">
@@ -162,7 +165,7 @@
     <footer class="footer">
         <div class="glass-footer">
             <img src="IMG_5504.png" alt="ZMH Logo">
-            <p>© 2026 ZMH Graphic Design Studio. All rights reserved.</p>
+            <p data-key="footer_text">© 2026 ZMH Graphic Design Studio. All rights reserved.</p>
         </div>
     </footer>
 
